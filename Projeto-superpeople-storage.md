@@ -36,5 +36,4 @@ Para calculo de experiencia do próximo nível os cálculos serão os seguintes
 
 Experiencia necessária = experiencia atual + (100 * nível atual) 
 
-
-... CONTINUA 
+Quando a experiencia necessária for atingida o valor deverá ser recalculado e um incremento ao nível deve ser feito automaticamente. 
