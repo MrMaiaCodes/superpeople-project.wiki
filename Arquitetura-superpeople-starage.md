@@ -29,4 +29,13 @@ Banco de dados embarcado para facilitar o desenvolvimento.
 
 ## Desenho arquitetural
 
+Aqui temos uma desenho simplificado de como se comportara a arquitetura
+
 ![image](https://user-images.githubusercontent.com/2912330/234732364-b2339211-3350-44b2-8626-38e66699c8e0.png)
+
+
+Agora apresentaremos um desenho mais detalhado de como será a arquitetura para os 2 principais domínios da aplicação (super people e super power)
+
+### Super people
+![superpeople-C3-LEVEL drawio](https://user-images.githubusercontent.com/2912330/234734045-3d31f17a-cab9-4ee9-ab5a-0dfd5db82ea8.png)
+
