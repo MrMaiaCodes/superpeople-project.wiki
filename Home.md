@@ -8,7 +8,7 @@ O projeto consistem em 3 (três) projetos listados abaixo:
 
 * superpeople-storage
 * superpeople-cla
-* superpeople-engine
+* superpeople-battle-engine
 
 Cada um destes responsável por uma atividade em particular, agora vamos detalhar as responsabilidades de cada um deles.
 
