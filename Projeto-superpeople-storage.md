@@ -34,6 +34,6 @@ Inicialmente teremos 30 pontos para distribuir entre esses atributos, contudo ne
 
 Para calculo de experiencia do próximo nível os cálculos serão os seguintes
 
-Experiencia necessária = experiencia atual + (100 * nível atual) 
+**Experiencia necessária = experiencia atual + (100 * nível atual) **
 
 Quando a experiencia necessária for atingida o valor deverá ser recalculado e um incremento ao nível deve ser feito automaticamente. 
