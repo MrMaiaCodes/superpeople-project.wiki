@@ -36,4 +36,19 @@ Para calculo de experiencia do próximo nível os cálculos serão os seguintes
 
 ** Experiencia necessária = experiencia atual + (100 * nível atual) **
 
-Quando a experiencia necessária for atingida o valor deverá ser recalculado e um incremento ao nível deve ser feito automaticamente. 
+Quando a experiencia necessária for atingida, a experiencia atual deve ser zerada e atualizada, subtraindo o valor da experiencia necessária, após isso, um incremento ao nível deve ser feito automaticamente e o valor da experiencia necessária para próximo nível deverá ser recalculado. 
+
+
+
+
+### Ganho de experiencia 
+
+A experiencia é adquirida apenas de uma forma nesse jogo, com participação em batalhas, as batalhas sempre serão em 2 jogadores, podendo ter 2 resultados possíveis: Vitoria ou Derrota.
+
+**Vitoria:**
+Para vitorias o calculo deve ser o seguinte:
+Experiencia ganha = (10*lvl atual)/1,5
+
+**DERROTA:**
+Para vitorias o calculo deve ser o seguinte:
+Experiencia ganha = (10*lvl atual)/2,5
